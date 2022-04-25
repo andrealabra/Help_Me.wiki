@@ -25,6 +25,7 @@ show proof of use of following (via screenshots /charts): Android Studio, JUnit 
 Code Design: contains the following
 
 **UML Class Hierarchy Diagram**: 
+
 <img width="598" alt="UML" src="https://user-images.githubusercontent.com/65309888/165152971-34dc167a-2184-42b6-ad41-86ab9e6710b1.png">
  
 **Working&Testing** screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
