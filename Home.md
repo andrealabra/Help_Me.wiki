@@ -8,7 +8,7 @@ Arshdeep Singh: Youtube screen,
 
 **Description**- give a detailed description of how your system works including:
  
-**Design Document**: Post a link to a PDF containing your design document (previously created in an exercise)
+**Design Document**: Post a link to a PDF containing your design document
 
 **State of System**: a description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off. 
 
@@ -23,8 +23,10 @@ show a screen shot that is READABLE (make it large enough) that shows the final 
 **Communicataions**
 show proof of use of following (via screenshots /charts): Android Studio, JUnit Test Cases, Git , OpenSource GitHub Repository, ZenHub and Slack
 Code Design: contains the following
-**UML Class Hierarchy Diagram**: showing Hierarchy and Cardinality and Object Associations for this project.
 
+**UML Class Hierarchy Diagram**: 
+<img width="598" alt="UML" src="https://user-images.githubusercontent.com/65309888/165152971-34dc167a-2184-42b6-ad41-86ab9e6710b1.png">
+ 
 **Working&Testing** screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 Testing discuss how code testing was performed BOTH for JUnit and Integration testing. Show screnshots of testing results.
 Note: Travis Ci testing is extra credit - Show results on TravisCi (screen shots) of auto deployement
