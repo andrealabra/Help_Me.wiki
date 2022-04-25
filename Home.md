@@ -1,10 +1,10 @@
 **Welcome to the Help_Me wiki!**
 
 **Team** - list first and last name as they appear in Blackboard of all the team members. Under each team member's name discuss their contribution.
-Andrian Anderson: Post it screen, 
+Andrian Anderson: Post it screen conncetion to firebase 
 Priyanka Gopal: Final-Calculator screen, created discord  
 Andrea Labra Orozco: Login, registration, firebase database, main page button control, post it xml, created GitHub, zenhub 
-Arshdeep Singh: Youtube screen,  
+Arshdeep Singh: Youtube screen using Youtube API   
 
 **Description**- give a detailed description of how your system works including:
  
