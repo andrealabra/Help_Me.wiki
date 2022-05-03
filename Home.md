@@ -46,7 +46,8 @@ Code Design: contains the following
 **Working&Testing** 
 [Help me App walkthrough.pdf](https://github.com/andrealabra/Help_Me/files/8612196/Help.me.App.walkthrough.pdf)
 
-**Database **: 
+**Database**
+ 
 
 
 
