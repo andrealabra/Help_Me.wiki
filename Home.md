@@ -10,6 +10,7 @@ Arshdeep Singh: Youtube screen using Youtube API
 
  
 **Design Document**: Post a link to a PDF containing your design document
+
 [mock-upHelpMe .pdf](https://github.com/andrealabra/Help_Me/files/8608087/mock-upHelpMe.pdf)
 
 
@@ -28,8 +29,11 @@ Arshdeep Singh: Youtube screen using Youtube API
 **show burndown chart**
 
 **Communicataions**
+Group 6 Discord: 
 
-show proof of use of following (via screenshots /charts): Android Studio, JUnit Test Cases, Git , OpenSource GitHub Repository, ZenHub and Slack
+<img width="1129" alt="Screen Shot 2022-05-02 at 8 05 55 PM" src="https://user-images.githubusercontent.com/65309888/166400242-470fecbc-e038-4b5b-bac4-53107523cf0b.png">
+
+
 
 Code Design: contains the following
 **UML Class Hierarchy Diagram**: 
