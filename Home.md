@@ -24,6 +24,9 @@ Arshdeep Singh: Youtube screen using Youtube API
 
 **Scrum Project Docs**
 
+<img width="1438" alt="Screen Shot 2022-05-02 at 8 08 19 PM" src="https://user-images.githubusercontent.com/65309888/166400361-5bcc714e-d6ae-418d-81ac-e396ec6d36a3.png">
+
+
 **show velocity chart**
 
 **show burndown chart**
