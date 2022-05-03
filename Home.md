@@ -7,6 +7,7 @@ Andrea Labra Orozco: Login, registration, firebase database, main page button co
 Arshdeep Singh: Youtube screen using Youtube API   
 
 **Description**- give a detailed description of how your system works including:
+The purpose of help me is for our user to have an app that will help them with their success with their school work. Help me will have a registration screen which will allow to error check the password to make sure it is entered correctly. This way we will facilitate user error when logging in. The log in screen will have accessible buttons to navigate to the register page. This page will have a error checking if the user input the wrong mobile or password a small toast massage will appear. Once successfully logged in, there will be 4 buttons that will help the user navigate to their desire needs. There will be a forum to ask questions and have other users answer them if they could. This will help build a community within our app. Additionally, there will be a screen to watch youtube videos on various school topics. Students will be able to get the tutoring catered to what they need. Lastly, help me will have a calculator screen that will be able to calculate the garde needed to get a desired grade on the final exam. And lastly a log out button, in case another user wants to log in from the same device. 
 
  
 **Design Document**: Post a link to a PDF containing your design document
@@ -15,6 +16,7 @@ Arshdeep Singh: Youtube screen using Youtube API
 
 
 **State of System**: a description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off. 
+All of our screens seem to have the functionality that they need. The only bug is that there is no place to see other users questions. 
 
 
 **Documentation**:
