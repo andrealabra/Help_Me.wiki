@@ -7,23 +7,31 @@ Andrea Labra Orozco: Login, registration, firebase database, main page button co
 Arshdeep Singh: Youtube screen using Youtube API   
 
 **Description**- give a detailed description of how your system works including:
+
  
 **Design Document**: Post a link to a PDF containing your design document
+[mock-upHelpMe .pdf](https://github.com/andrealabra/Help_Me/files/8608087/mock-upHelpMe.pdf)
+
 
 **State of System**: a description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off. 
 
+
 **Documentation**:
 **Code Documentation**: 
-**JavaDoc URL**: Posting of JavaDoc code to a GithubPages site using the Javadoc you store in the /docs directory you will create in your github repository.
- Give URL to the **GIthubPage**s site here. Every class, its variables and methods MUST be documented/described --not just listed and any special algorithms used, etc discussed here. Make the URL launch into a new browser window.
-**Scrum Project Docs**
-show a screen shot that is READABLE (make it large enough) that shows the final Scrum Board with various taks and who completed them
-**show velocity chart**
-**show burndown chart**
-**Communicataions**
-show proof of use of following (via screenshots /charts): Android Studio, JUnit Test Cases, Git , OpenSource GitHub Repository, ZenHub and Slack
-Code Design: contains the following
 
+**JavaDoc URL**: (No JavaDoc needed for this project) 
+
+**Scrum Project Docs**
+
+**show velocity chart**
+
+**show burndown chart**
+
+**Communicataions**
+
+show proof of use of following (via screenshots /charts): Android Studio, JUnit Test Cases, Git , OpenSource GitHub Repository, ZenHub and Slack
+
+Code Design: contains the following
 **UML Class Hierarchy Diagram**: 
 
 <img width="598" alt="UML" src="https://user-images.githubusercontent.com/65309888/165152971-34dc167a-2184-42b6-ad41-86ab9e6710b1.png">
