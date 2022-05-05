@@ -28,10 +28,8 @@ All of our screens seem to have the functionality that they need. The only bug i
 
 <img width="1438" alt="Screen Shot 2022-05-02 at 8 08 19 PM" src="https://user-images.githubusercontent.com/65309888/166400361-5bcc714e-d6ae-418d-81ac-e396ec6d36a3.png">
 
+<img width="1440" alt="Screen Shot 2022-05-05 at 9 31 03 AM" src="https://user-images.githubusercontent.com/65309888/166970352-94ca3d43-305a-4bff-b2d0-bdff0e37f76f.png">
 
-**show velocity chart**
-
-**show burndown chart**
 
 **Communicataions**
 Group 6 Discord: 
